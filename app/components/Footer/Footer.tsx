@@ -29,7 +29,15 @@ const Footer = () => {
       <div className={styles.footerContent}>
         <div className={styles.left}>
           <div className={styles.logoText}>
-            <Link href="/" className={styles.radassistLogo}>RadAssist</Link>
+            <Link href="/" className={styles.radassistLogo}>
+              <Image 
+                src="/logo/navLogo.svg" 
+                alt="RadAssist Logo" 
+                width={32} 
+                height={32} 
+              />
+              RadAssist
+            </Link>
           </div>
           <div className={styles.socialLinks}>
             {socialLinks.map((link) => (

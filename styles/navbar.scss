@@ -26,6 +26,9 @@ $mobile-menu-bg: rgba(0, 0, 0, 0.95);
     align-items: center;
     
     .navbar-logo {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
       font-size: 1.5rem;
       font-weight: 700;
       color: $text-light;

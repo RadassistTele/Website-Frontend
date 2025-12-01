@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import '../../../styles/navbar.scss';
 
 const Navbar = () => {
@@ -33,7 +34,14 @@ const Navbar = () => {
     <nav className={`navbar ${isScrolled ? 'scrolled' : ''}`}>
       <div className="navbar-container">
         <Link href="/" className="navbar-logo" onClick={closeMobileMenu}>
-          RadAssist
+          <Image 
+            src="/logo/navLogo.svg" 
+            alt="RadAssist Logo" 
+            width={40} 
+            height={40} 
+            priority
+          />
+          <span>RadAssist</span>
         </Link>
         
         {/* Desktop Menu */}
