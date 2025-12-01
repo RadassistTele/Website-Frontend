@@ -1,55 +1,261 @@
 .whyChooseUsSection {
-  background: #f4f7fb;
-  padding: 60px 0 50px 0;
+  background: linear-gradient(135deg, #f8faff 0%, #e8f2ff 100%);
+  padding: 0  40px 40px;
   display: flex;
   flex-direction: column;
   align-items: center;
+  position: relative;
+  overflow: hidden;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+      radial-gradient(circle at 20% 80%, rgba(26, 35, 126, 0.03) 0%, transparent 50%),
+      radial-gradient(circle at 80% 20%, rgba(0, 82, 213, 0.03) 0%, transparent 50%);
+    pointer-events: none;
+  }
+}
+
+.container {
+  max-width: 1200px;
+  width: 100%;
+  padding: 0 2rem;
+  position: relative;
+  z-index: 1;
 }
 
 .heading {
-  font-size: 2.3rem;
+  font-size: 3rem;
   color: #1a237e;
-  font-weight: 700;
-  margin-bottom: 36px;
-  letter-spacing: 1px;
+  font-weight: 800;
+  margin-bottom: 60px;
+  letter-spacing: 1.5px;
+  text-align: center;
+  position: relative;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+
+  &::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(90deg, #1a237e, #0052d5);
+    border-radius: 2px;
+  }
+
+  &.headingVisible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  @media (max-width: 768px) {
+    font-size: 2.5rem;
+  }
 }
 
 .reasonsGrid {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 32px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 40px;
   justify-content: center;
-//   max-width: 1100px;
+  width: 100%;
+
+  @media (max-width: 768px) {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
 }
 
 .reasonCard {
-  background: #fff;
-  border-radius: 16px;
-  box-shadow: 0 2px 16px rgba(30, 34, 90, 0.10);
-  padding: 32px 28px 24px 28px;
-  width: 300px;
-  min-height: 180px;
+  background: linear-gradient(145deg, #ffffff 0%, #f8faff 100%);
+  border-radius: 24px;
+  box-shadow: 
+    0 10px 40px rgba(26, 35, 126, 0.08),
+    0 1px 3px rgba(26, 35, 126, 0.05);
+  padding: 40px 32px 36px 32px;
+  min-height: 240px;
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  transition: transform 0.2s, box-shadow 0.2s;
-  z-index: 40;;
+  position: relative;
+  transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  border: 1px solid rgba(26, 35, 126, 0.05);
+  opacity: 0;
+  transform: translateY(60px) scale(0.9);
+  overflow: hidden;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #1a237e, #0052d5, #283593);
+    transform: translateX(-100%);
+    transition: transform 0.6s ease;
+  }
+
+  &.cardVisible {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    transition-delay: var(--delay);
+
+    &::before {
+      transform: translateX(0);
+    }
+  }
+
+  &:hover {
+    transform: translateY(-12px) scale(1.02);
+    box-shadow: 
+      0 25px 60px rgba(26, 35, 126, 0.15),
+      0 5px 15px rgba(26, 35, 126, 0.08);
+    border-color: rgba(26, 35, 126, 0.1);
+
+    .cardGlow {
+      opacity: 1;
+      transform: scale(1.1);
+    }
+
+    .iconWrapper {
+      transform: scale(1.1) rotate(5deg);
+      background: linear-gradient(135deg, #0052d5, #1a237e);
+
+      .icon {
+        transform: scale(1.2);
+      }
+    }
+
+    h3 {
+      color: #0052d5;
+    }
+  }
 }
 
-.reasonCard:hover {
-  transform: translateY(-6px) scale(1.03);
-  box-shadow: 0 8px 32px rgba(30, 34, 90, 0.16);
+.cardHeader {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  gap: 16px;
+}
+
+.iconWrapper {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, #283593, #1a237e);
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  box-shadow: 0 8px 25px rgba(40, 53, 147, 0.2);
+
+  .icon {
+    font-size: 24px;
+    transition: transform 0.3s ease;
+    filter: brightness(1.1);
+  }
 }
 
 .reasonCard h3 {
-  font-size: 1.2rem;
+  font-size: 1.4rem;
   color: #283593;
-  margin-bottom: 10px;
-  margin-top: 0;
+  margin: 0;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  transition: color 0.3s ease;
+  flex: 1;
 }
 
 .reasonCard p {
-  font-size: 1rem;
-  color: #444;
+  font-size: 1.05rem;
+  color: #555;
   margin: 0;
+  line-height: 1.7;
+  font-weight: 400;
+}
+
+.cardGlow {
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(26, 35, 126, 0.03) 0%, transparent 70%);
+  opacity: 0;
+  transform: scale(0.8);
+  transition: all 0.4s ease;
+  pointer-events: none;
+  z-index: -1;
+}
+
+// Floating animation for some visual appeal
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.reasonCard:nth-child(odd) {
+  animation: float 6s ease-in-out infinite;
+  animation-delay: 1s;
+}
+
+.reasonCard:nth-child(even) {
+  animation: float 6s ease-in-out infinite;
+  animation-delay: 3s;
+  animation-direction: reverse;
+}
+
+// Responsive design
+@media (max-width: 1024px) {
+  .reasonsGrid {
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .whyChooseUsSection {
+    padding: 80px 0 60px 0;
+  }
+
+  .heading {
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+  }
+
+  .reasonCard {
+    padding: 32px 24px 28px 24px;
+    min-height: 200px;
+  }
+
+  .iconWrapper {
+    width: 50px;
+    height: 50px;
+
+    .icon {
+      font-size: 20px;
+    }
+  }
+
+  .reasonCard h3 {
+    font-size: 1.25rem;
+  }
+
+  .reasonCard p {
+    font-size: 1rem;
+  }
 }
