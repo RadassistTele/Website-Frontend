@@ -34,8 +34,8 @@ const Footer = () => {
               <Image 
                 src="/logo/navLogo.svg" 
                 alt="RadAssist Logo" 
-                width={32} 
-                height={32} 
+                width={50} 
+                height={50} 
               />
               RadAssist
             </Link>

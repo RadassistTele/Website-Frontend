@@ -22,7 +22,7 @@ const page = () => {
           <div className="hero-container">
             <div className="hero-content">
               <h1>RadAssist Teleradiology</h1>
-              <p>Advanced AI-powered radiology solutions for healthcare professionals</p>
+              <p>Expert CT, MRI, and X-ray reporting with consistent accuracy and round-the-clock availability.</p>
               <button className="cta-button">Get Started</button>
             </div>
             <div className="hero-image" style={{ zIndex: 40 }}>
