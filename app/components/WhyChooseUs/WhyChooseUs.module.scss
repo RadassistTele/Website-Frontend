@@ -26,7 +26,7 @@
   width: 100%;
   padding: 0 2rem;
   position: relative;
-  z-index: 1;
+  z-index: 51;
 }
 
 .heading {
@@ -88,6 +88,7 @@
   flex-direction: column;
   position: relative;
   transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  z-index: 60;
   border: 1px solid rgba(26, 35, 126, 0.05);
   opacity: 0;
   transform: translateY(60px) scale(0.9);
