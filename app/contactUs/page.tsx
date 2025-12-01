@@ -83,7 +83,7 @@ const ContactUs = () => {
             Get in <span className="highlight">Touch</span>
           </h1>
           <p className="hero-subtitle">
-            Ready to revolutionize your radiology workflow? Let's start a conversation.
+            Ready to revolutionize your radiology workflow? Let&apos;s start a conversation.
           </p>
           <div className="scroll-indicator">
             <div className="scroll-arrow"></div>

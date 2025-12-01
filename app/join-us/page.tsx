@@ -1,13 +1,10 @@
 
 "use client"
 import styles from './JoinUs.module.scss';
-import Navbar from '../components/Navbar/Navbar';
 import Footer from '../components/Footer/Footer';
 import { useState } from 'react';
 
 const whatsappNumber = '919588622796';
-
-import ParticlesComponent from '../components/particles/particles';
 
 export default function JoinUs() {
   const [doctorName, setDoctorName] = useState('');
