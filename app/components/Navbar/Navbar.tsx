@@ -47,16 +47,16 @@ const Navbar = () => {
         {/* Desktop Menu */}
         <ul className="navbar-menu">
           <li className="navbar-item">
-            <a href="#home" className="navbar-link">Home</a>
+            <a href="/" className="navbar-link">Home</a>
           </li>
           <li className="navbar-item">
             <a href="#services" className="navbar-link">Services</a>
           </li>
-          <li className="navbar-item">
+          {/* <li className="navbar-item">
             <a href="#about" className="navbar-link">About</a>
-          </li>
+          </li> */}
           <li className="navbar-item">
-            <a href="#contact" className="navbar-link">Contact</a>
+            <a href="/contact" className="navbar-link">Contact</a>
           </li>
           <li className="navbar-item">
             <Link href="/join-us" className="navbar-link">Join Us</Link>
