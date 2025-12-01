@@ -18,7 +18,7 @@ const navLinks = [
     { name: "Why Choose Us", url: "/#whychooseus" },
   ],
   [
-    { name: "Contact", url: "/#contact" },
+    { name: "Contact", url: "/contactUs" },
     { name: "About", url: "/#about" },
     { name: "Careers", url: "/#careers" },
   ],

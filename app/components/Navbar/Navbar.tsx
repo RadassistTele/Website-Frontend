@@ -56,7 +56,7 @@ const Navbar = () => {
             <a href="#about" className="navbar-link">About</a>
           </li> */}
           <li className="navbar-item">
-            <a href="/contact" className="navbar-link">Contact</a>
+            <a href="/contactUs" className="navbar-link">Contact</a>
           </li>
           <li className="navbar-item">
             <Link href="/join-us" className="navbar-link">Join Us</Link>
