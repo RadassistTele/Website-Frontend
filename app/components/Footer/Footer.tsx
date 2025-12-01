@@ -7,7 +7,8 @@ import Link from "next/link";
 const socialLinks = [
   { name: "Twitter", url: "https://twitter.com", icon: "/icons/twitter.svg" },
   { name: "LinkedIn", url: "https://www.linkedin.com/in/radassist-teleradiology-services-23baa4390/", icon: "/icons/linkedin.svg" },
-  { name: "Facebook", url: "https://facebook.com", icon: "/icons/facebook.svg" },
+  // { name: "Facebook", url: "https://facebook.com", icon: "/icons/facebook.svg" },
+  { name: "Instagram", url: "https://instagram.com", icon: "/icons/instagram.svg" },
 ];
 
 const navLinks = [
