@@ -32,7 +32,7 @@ const Navbar = () => {
 
   return (
     <nav className={`navbar ${isScrolled ? 'scrolled' : ''}`}>
-      <div className="navbar-container">
+      <div className="navbar-container align-left">
         <Link href="/" className="navbar-logo" onClick={closeMobileMenu}>
           <Image 
             src="/logo/navLogo.svg" 
@@ -43,8 +43,7 @@ const Navbar = () => {
           />
           <span>RadAssist</span>
         </Link>
-        
-        {/* Desktop Menu */}
+        {/* Desktop Menu - aligned left by .align-left class */}
         <ul className="navbar-menu">
           <li className="navbar-item">
             <Link href="/" className="navbar-link">Home</Link>
@@ -52,9 +51,6 @@ const Navbar = () => {
           <li className="navbar-item">
             <a href="#services" className="navbar-link">Services</a>
           </li>
-          {/* <li className="navbar-item">
-            <a href="#about" className="navbar-link">About</a>
-          </li> */}
           <li className="navbar-item">
             <Link href="/contactUs" className="navbar-link">Contact</Link>
           </li>
@@ -62,7 +58,6 @@ const Navbar = () => {
             <Link href="/join-us" className="navbar-link">Join Us</Link>
           </li>
         </ul>
-
         {/* Hamburger Menu Button */}
         <button 
           className={`hamburger-menu ${isMobileMenuOpen ? 'active' : ''}`}
@@ -73,9 +68,8 @@ const Navbar = () => {
           <span></span>
           <span></span>
         </button>
-        
         {/* Mobile Menu Overlay */}
-        <div className={`mobile-menu ${isMobileMenuOpen ? 'active' : ''}`}>
+        <div className={`mobile-menu ${isMobileMenuOpen ? 'active' : ''}`}> 
           <ul className="mobile-menu-items">
             <li>
               <a href="#home" onClick={closeMobileMenu}>Home</a>
@@ -93,16 +87,11 @@ const Navbar = () => {
               <Link href="/join-us" onClick={closeMobileMenu}>Join Us</Link>
             </li>
             <li>
-              <a href="#contact" className="mobile-cta" onClick={closeMobileMenu}>
-                Get Started
-              </a>
+              {/* Removed Get Started from mobile menu */}
             </li>
           </ul>
         </div>
-        
-        <a href="#contact" className="navbar-cta desktop-only">
-          Get Started
-        </a>
+        {/* Removed Get Started from desktop nav */}
       </div>
     </nav>
   );
