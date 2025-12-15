@@ -4,8 +4,25 @@
   box-sizing: border-box;
 }
 
+@font-face {
+  font-family: "Montserrat-Regular";
+  src: url("/fonts/Montserrat-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Montserrat-Bold";
+  src: url("/fonts/Montserrat-ExtraBold.ttf") format("truetype");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+
 body {
-  font-family: 'Arial', sans-serif;
+  font-family: 'Montserrat-Regular', Arial,  sans-serif;
   line-height: 1.6;
   color: #333;
 }
