@@ -21,7 +21,7 @@ const page = () => {
         <section className="hero-section">
           <div className="hero-container">
             <div className="hero-content">
-              <h1 className='Montserrat-Bold ! important'>RadAssist Teleradiology</h1>
+              <h1 className="montserrat-bold">RadAssist Teleradiology</h1>
               <p>Expert CT, MRI, and X-ray reporting with consistent accuracy and round-the-clock availability.</p>
             </div>
             <div className="hero-image" style={{ zIndex: 40 }}>
